@@ -4,10 +4,8 @@ opencode plugin that captures token usage per model and forwards it to an intern
 
 Part of a system that measures a company's token usage.
 It requires the backend, the frontend and at least one plugin that sends the data.  
-The backend can be found here:  
-https://github.com/neuland/tokendashboard-backend  
-the frontend here:  
-https://github.com/neuland/tokendashboard-frontend  
+Backend and frontend can be found here:  
+https://github.com/neuland/tokendashboard
 and the other plugins here:  
 Claude: https://github.com/neuland/tokendashboard-plugin-claude
 Copilot: https://github.com/neuland/tokendashboard-plugin-copilot
